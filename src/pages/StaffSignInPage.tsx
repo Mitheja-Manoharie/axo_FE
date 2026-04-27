@@ -48,6 +48,7 @@ export default function StaffSignInPage() {
         }
 
         authService.saveAuth(data.token, { 
+          id: data.id,  
           username: data.username, 
           email: data.email, 
           role: data.role as 'ADMIN' | 'STAFF' | 'CUSTOMER' 

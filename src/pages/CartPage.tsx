@@ -5,7 +5,7 @@ import './CartPage.css';
 
 export default function CartPage() {
   const navigate = useNavigate();
-  const { items, removeItem, changeQty, subtotal } = useCart();
+  const { items, removeItem, changeQty } = useCart();
 
   const getDiscountedPrice = (product: any) => {
     if (

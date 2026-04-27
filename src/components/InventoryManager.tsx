@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { updateInventory } from '../services/inventoryApi';
 
 interface InventoryManagerProps {
