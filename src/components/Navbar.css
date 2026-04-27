@@ -305,6 +305,10 @@
   display: flex;
 }
 
+.navbar__mobile-auth {
+  display: contents;
+}
+
 .navbar__mobile-link {
   color: var(--text);
   font-size: 1rem;
